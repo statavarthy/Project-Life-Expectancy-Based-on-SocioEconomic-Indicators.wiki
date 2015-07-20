@@ -15,9 +15,11 @@ Solution Environment : Visual Studio Ultimate 2013
 Testing Framework used : Nunit Framework
 
 Approach:
-1.Parsed the Grocery Stores CSV file and stored the values of grocery store names, license ID in an array of structure.
-2.Parsed the Food Inspection CSV file and stored the values of inspection status for the only grocery stores of the year 2013 in an array of structure.
-3.Parsed the building Inspection CSV file and store the values of building address and building violations.
+Function `parselifeExpectancyData` parse the life expectancy CSV file and store the value of life expectancy and community area in an array of structure.
+Function `parsesocioEconomicData` parse the socio-economic indiactor CSV file and store the value of community area, poverty, unemployment, per capita income in an array of structure
+Approach:
+
+
 4. Compared the License ID in the grocery stores with the food Inspection to check for FAILED inspections in the year 2013.
 5.Entries not found in Food Inspections, are termed as Not Inspected.
 6.Compared the Failed entries address with building violations to check for building violations.
