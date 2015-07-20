@@ -1,10 +1,12 @@
-Welcome to the Project-LifeExpectancyBasedOnSocioEconomicIndicators wiki!
+### LifeExpectancyBasedOnSocioEconomicIndicators WIKI !!
 
-### Objective: This project build with the aim to determine relation of the Life expectancy in different communities of Chicago based on Socio-Economic indicators like poverty, unemployment and Per Capita Income. 
+##### Objective:
+This project build with the aim to determine relation of the Life expectancy in different communities of Chicago based on Socio-Economic indicators like poverty, unemployment and Per Capita Income. 
 
-### GitHub URL: https://github.com/statavarthy/Project-Life-Expectancy-Based-on-SocioEconomic-Indicators
+##### GitHub URL:
+https://github.com/statavarthy/Project-Life-Expectancy-Based-on-SocioEconomic-Indicators
 
-### Data Used:
+##### Data Used:
 
 1.Public health Statistice- Life Expectancy By Community Area - https://data.cityofchicago.org/Health-Human-Services/Public-Health-Statistics-Life-Expectancy-By-Commun/qjr3-bm53
 
@@ -14,7 +16,7 @@ Programming Language used : C#
 Solution Environment : Visual Studio Ultimate 2013
 Testing Framework used : Nunit Framework
 
-### Approach:
+##### Approach:
 
 Function `parselifeExpectancyData` parse the life expectancy CSV file and store the value of life expectancy and community area in an array of structure.
 
@@ -24,7 +26,7 @@ Function `CorrelationAnalysis(lifeExpectancy[] lifeExpectancyData, SocioEconomic
 
 `processData()` is used to call the functions `parselifeExpectancyData`, `parsesocioEconomicData` and `CorrelationAnalysis`.
 
-GUI Controls:
+**GUI Controls:**
 
 Find Correlation `Button_Click(object sender, RoutedEventArgs e)`
 
@@ -39,6 +41,10 @@ To view Poverty in different communities of Chicago `Button_Click_4` outputs a f
 To view Unemployment in different communities of Chicago `Button_Click_5` outputs a form showing Unemployment, community wise.
 
 To view Per Capita Income in different communities of Chicago `Button_Click_6` outputs a form showing per-capita Income, community wise.
+
+To view the trend of life expectancy in Chicago `Button_Click_7`outputs the life expectancy trend for the year 1990 and 2000 in the selected community.
+
+
 
 
 
