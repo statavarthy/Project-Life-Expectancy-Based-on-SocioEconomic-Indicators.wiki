@@ -1,10 +1,18 @@
-**LifeExpectancyBasedOnSocioEconomicIndicators Project-wiki!!**
+**LifeExpectancyBasedOnSocioEconomicIndicators Project-wiki**
 
 ##### Objective:
-This project build with the aim to determine relation of the Life expectancy in different communities of Chicago based on Socio-Economic indicators like poverty, unemployment and Per Capita Income. 
+This project build with the aim to determine relation of the Life expectancy in different communities of Chicago based on Socio-Economic indicators like poverty, unemployment and Per Capita Income.
+
+
+***
+ 
 
 ##### GitHub URL:
 https://github.com/statavarthy/Project-Life-Expectancy-Based-on-SocioEconomic-Indicators
+
+
+***
+
 
 ##### Data Used:
 
@@ -12,9 +20,17 @@ https://github.com/statavarthy/Project-Life-Expectancy-Based-on-SocioEconomic-In
 
 2.census data- Socio Economic indicators-https://data.cityofchicago.org/Health-Human-Services/Census-Data-Selected-socioeconomic-indicators-in-C/kn9c-c2s2
 
+
+***
+
+
 Programming Language used : C#
 Solution Environment : Visual Studio Ultimate 2013
 Testing Framework used : Nunit Framework
+
+
+***
+
 
 ##### Approach:
 
