@@ -1,10 +1,10 @@
 Welcome to the Project-LifeExpectancyBasedOnSocioEconomicIndicators wiki!
 
-Objective: This project build with the aim to determine relation of the Life expectancy in different communities of Chicago based on Socio-Economic indicators like poverty, unemployment and Per Capita Income. 
+### Objective: This project build with the aim to determine relation of the Life expectancy in different communities of Chicago based on Socio-Economic indicators like poverty, unemployment and Per Capita Income. 
 
-GitHub URL: https://github.com/statavarthy/Project-Life-Expectancy-Based-on-SocioEconomic-Indicators
+### GitHub URL: https://github.com/statavarthy/Project-Life-Expectancy-Based-on-SocioEconomic-Indicators
 
-Data Used:
+### Data Used:
 
 1.Public health Statistice- Life Expectancy By Community Area - https://data.cityofchicago.org/Health-Human-Services/Public-Health-Statistics-Life-Expectancy-By-Commun/qjr3-bm53
 
@@ -14,16 +14,31 @@ Programming Language used : C#
 Solution Environment : Visual Studio Ultimate 2013
 Testing Framework used : Nunit Framework
 
-Approach:
+### Approach:
+
 Function `parselifeExpectancyData` parse the life expectancy CSV file and store the value of life expectancy and community area in an array of structure.
-Function `parsesocioEconomicData` parse the socio-economic indiactor CSV file and store the value of community area, poverty, unemployment, per capita income in an array of structure
-Approach:
+
+Function `parsesocioEconomicData` parse the socio-economic indiactor CSV file and store the value of community area, poverty, unemployment, per capita income in an array of structure.
+
+Function `CorrelationAnalysis(lifeExpectancy[] lifeExpectancyData, SocioEconomicIndicators[] socioEconomicData)` store data of life expectancy, poverty, Unemployment and per capita income in respective arrays and perason correlation is used to find the relation of life expectancy withe different socio-economic indicators.
+
+`processData()` is used to call the functions `parselifeExpectancyData`, `parsesocioEconomicData` and `CorrelationAnalysis`.
+
+GUI Controls:
+
+Find Correlation `Button_Click(object sender, RoutedEventArgs e)`
+
+This method checks which check-box is clicked and display the result of the correlation of life expectancy with various socio-economic indicators depending upon the check-box clicked.
+
+Clear `Button_Click_1`- This method clears the result box and set check-box LifeUnemployment, LifeperCapita and LifePoverty unchecked.
+
+To view Life expectancy for different communities in Chicago button `Button_Click_2` outputs a form showing the life expectancy in Chicago community wise.
+
+To view Poverty in different communities of Chicago `Button_Click_4` outputs a form showing poverty, community wise.
+
+To view Unemployment in different communities of Chicago `Button_Click_5` outputs a form showing Unemployment, community wise.
+
+To view Per Capita Income in different communities of Chicago `Button_Click_6` outputs a form showing per-capita Income, community wise.
 
 
-4. Compared the License ID in the grocery stores with the food Inspection to check for FAILED inspections in the year 2013.
-5.Entries not found in Food Inspections, are termed as Not Inspected.
-6.Compared the Failed entries address with building violations to check for building violations.
-7.Compared the Not inspected entries with building violations to check for building violations.
-8.In the final database checked for multiple entries with different dates to consider only latest cases.
-9.Displayed options to the user to see the different types of records that the user wishes to see.
-10.Displayed the selected records to the user.
+
