@@ -60,7 +60,9 @@ To view Per Capita Income in different communities of Chicago `Button_Click_6` o
 
 To view the trend of life expectancy in Chicago `Button_Click_7`outputs the life expectancy trend for the year 1990 and 2000 in the selected community.
 
+To view the contributions of various indicators in a particular neighborhood `Button_Click_9 ` outputs a piechart representation of the contribution.
 
+##### Queries:
 
-
+Write to -  statavarthy@luc.edu or pagarwal@luc.edu
 
