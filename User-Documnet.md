@@ -20,17 +20,25 @@ To find the correlation, Users need to select the desired options in the check-b
 
 In order to view a graphical layout of various parameters, users can click on the respective button to check the measurement and find how value is varying across the communities. Option available for graphical represenation are:
 
-* View life expectancy in different communities of Chicago.
+* View life expectancy in different communities of Chicago - Life Expectancy Statistics.
 
-* View Poverty in different communities of Chicago.
+* View Poverty in different communities of Chicago - Poverty Statistics.
 
-* View Unemployment in different communities of Chicago.
+* View Unemployment in different communities of Chicago - Unemployment statistics.
 
-* View per-Capita in different communities of Chicago.
+* View per-Capita in different communities of Chicago - Per capita statistics.
 
 
 ***
 
+
+In order to get a pie chart representation of Socio-economic indicators in various communities and to find the trend of life expectancy in the neighborhood user can select the neighborhood name from the drop down and select the respective option from the button.
+
+
+***
+
+
+Using this Layout user can find how life expectancy is related to Poverty, Unemployment and per-capita income in the neighborhood.
 
 
 
