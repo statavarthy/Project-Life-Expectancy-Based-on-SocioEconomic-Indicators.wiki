@@ -26,7 +26,6 @@ https://github.com/statavarthy/Project-Life-Expectancy-Based-on-SocioEconomic-In
 
 Programming Language used : C#
 Solution Environment : Visual Studio Ultimate 2013
-Testing Framework used : Nunit Framework
 
 
 ***
